@@ -16,3 +16,7 @@
 -Muestra DEMO del maquetado de la app Educando
 -Uso de firebase para logear usuarios
 
+**Dayly 04/09/2023**
+-Creamos la rama documentación
+-Subimos la documentación IEEE830 al repositorio
+-Creamos las Issues con las respectivas US (Historias de Usuario) y sus TK (Tareas)  
