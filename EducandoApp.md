@@ -9,9 +9,15 @@ Página educativa de programación web donde el usuario podrá buscar, valorar, 
 INTEGRANTES
 
 [AGUIRRE, Cintia Valeria Bettiana](https://github.com/aguirre-valeria)
+
 [APARACIO, Fernando](https://github.com/Aparicio-Fernando)
+
 [BALZA, Juan](https://github.com/JuanBalza)
+
 [DIAZ, Dario](https://github.com/dario1595)
+
 [LUNA, Juan Eduardo](https://github.com/eduscba)
+
 [Moreno, Romeo](https://github.com/romeomoreno)
+
 [Ramos, Isaias](https://github.com/isaias4912)
