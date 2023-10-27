@@ -1,7 +1,7 @@
 En esta página se anexa la documentación relacionada con nuestro proyecto "EducandoApp", incluye:
 - Documento IEEE830.
 - Los 4 diagramas (DER, modelo relacional, diagrama de clases y casos de uso).
-- Videos realizados (video demo de Sprint 1, video demo de Sprint 2 y video de accesibilidad).
+- Videos realizados (video demo de Sprint 1 y video demo de Sprint 2).
 
 # 📄 DOCUMENTOS 
 
@@ -63,9 +63,4 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 
 Acceso: [Video Demo del Sprint 2]()
 
-## **Video de Accesibilidad** ♿
 
-Descripción: En este video, un miembro del equipo, Romeo Santos, muestra cómo hemos implementado la accesibilidad en "EducandoApp" para garantizar que todos los usuarios puedan disfrutar de la aplicación de manera inclusiva.
-<br/>
-
-Acceso: [Video de Accesibilidad]()
