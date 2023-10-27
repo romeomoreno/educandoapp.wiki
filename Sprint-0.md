@@ -1,4 +1,4 @@
-#   Registro de reuniones llevadas a cabo durante el Sprint 0
+#   Registro de ceremonías (Sprint 0)
 
 
 
@@ -8,8 +8,6 @@
 - Se crea el repositorio **educandoapp**. 📁
 - Se debate sobre funcionalidades del proyecto de la aplicación móvil Educandoapp. 💬
 
-<br>
-
 ### **DAILY 24/08/2023**
 
 - Se reúne el Development Team para definir características y divisiones de trabajo sobre el proyecto de la app. 👥
@@ -18,17 +16,15 @@
 - Se arma el Readme con su respectivo contenido. 📝
 - Se busca información para crear boceto de app con Java o Kotlin. ✏️
 
-<br>
-
-**DAILY 28/08/2023**
+### **DAILY 28/08/2023**
 
 - Se definen las primeras Historias de Usuarios. 📖
 - Se realiza la muestra del boceto. 📱✨
 - Se presenta una DEMO del maquetado de la app Educando. 🎬
 - Se usa Firebase para loguear usuarios. 🔥
 
-<br>
-**Daily 04/09/2023**
--Creamos la rama documentación
--Subimos la documentación IEEE830 al repositorio
--Creamos las Issues con las respectivas US (Historias de Usuario) y sus TK (Tareas)  
+### **Daily 04/09/2023**
+
+- Se crea la rama documentación.  🌿
+- Se sube la documentación IEEE830 al repositorio. 📂
+- Se crean las Issues con las respectivas US (Historias de Usuario) y sus TK (Tareas). 🚀
