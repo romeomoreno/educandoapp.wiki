@@ -15,3 +15,5 @@
 
 ### **Daily 29/09/2023** 📦 
 - Entrega final del Sprint 1, con cada una de las consignas que se solicitaron, y video de demostración de la app.
+
+-[Videos](https://github.com/romeomoreno/educandoapp/wiki/Documentaci%C3%B3n#-videos)
