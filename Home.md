@@ -30,9 +30,11 @@ Acompaña a nuestro equipo de desarrollo en su emocionante viaje, desde la conce
 
 ### **3. Documentación:** 
 
+[Documentación](https://github.com/romeomoreno/educandoapp/wiki/Documentaci%C3%B3n)
+
 ### **4. Testing:** 
 
- 📃
+ 📃[Testing](https://github.com/romeomoreno/educandoapp/wiki#4-testing)
 
 ## **Nuestro Equipo** 💡
 -	<a href="https://github.com/aguirre-valeria">AGUIRRE, Cintia Valeria Bettiana</a>
