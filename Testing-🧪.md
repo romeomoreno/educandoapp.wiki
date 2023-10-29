@@ -9,6 +9,10 @@ Documentamos 4 casos de prueba fundamentales para garantizar la calidad y el ren
 También adjuntamos capturas de pantalla de los mismos:
 
 
+![educandoapp-4 casos de prueba](https://github.com/romeomoreno/educandoapp/assets/104795749/a4d3910a-5ef1-40db-aff4-4553bb673db2)
+![educandoapp-4 casos de prueba-capturas](https://github.com/romeomoreno/educandoapp/assets/104795749/20834071-2f08-4f49-a82a-cfc508e142cf)
+
+
 ## 📋 **SPRINT 2**
 
 ### **Video de Accesibilidad** 🎥
