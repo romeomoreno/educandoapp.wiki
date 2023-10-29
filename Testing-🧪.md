@@ -16,9 +16,9 @@ También adjuntamos capturas de pantalla de los mismos:
 Descripción: En este video, un miembro del equipo, Romeo Santos, muestra cómo hemos implementado la accesibilidad en "EducandoApp" para garantizar que todos los usuarios puedan disfrutar de la aplicación de manera inclusiva.
 <br/>
 
-Acceso: [Video de Accesibilidad](https://drive.google.com/file/d/1Q_dDtSg70lsAgCvwc_t8z_rm86u9XhSz/view)
+Acceso: [Video de Accesibilidad](https://drive.google.com/file/d/1Q_dDtSg70lsAgCvwc_t8z_rm86u9XhSz/view){:target="_blank"}
 
 ### **Automatización con Selenium IDE** ⚙️
 Automatizamos pruebas utilizando Selenium IDE Ccon el siguiente material de estudio obligatorio - Eje Temático N° 1.
 
-Acceso: [Automatización Selenium IDE](https://drive.google.com/file/d/1PufRts_BKHr0CdAH_ub7wPrl7ha1aZiV/view)
+Acceso: [Automatización Selenium IDE](https://drive.google.com/file/d/1PufRts_BKHr0CdAH_ub7wPrl7ha1aZiV/view){:target="_blank"}
