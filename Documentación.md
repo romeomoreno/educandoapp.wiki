@@ -19,7 +19,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** El diagrama DER muestra las entidades y las relaciones en la base de datos de la aplicación. Es esencial para comprender cómo se almacenan y se relacionan los datos.
 <br/>
 
-**Acceso:**
+**Acceso:** [Diagrama Entidad-Relación (DER)](https://github.com/romeomoreno/educandoapp/blob/develop/documentacion/Modelo%20Entidad%20relacion.jpeg)
 
 
 ## **3. Modelo relacional** 🗃️
