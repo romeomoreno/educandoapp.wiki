@@ -25,4 +25,4 @@ Acceso: [Video de Accesibilidad](https://drive.google.com/file/d/1Q_dDtSg70lsAgC
 ### **Automatización con Selenium IDE** ⚙️
 Automatizamos pruebas utilizando Selenium IDE Ccon el siguiente material de estudio obligatorio - Eje Temático N° 1.
 
-Acceso: [Automatización Selenium IDE](https://drive.google.com/file/d/1PufRts_BKHr0CdAH_ub7wPrl7ha1aZiV/view){:target="_blank"}
+Acceso: [Automatización Selenium IDE](https://drive.google.com/file/d/1PufRts_BKHr0CdAH_ub7wPrl7ha1aZiV/view)
