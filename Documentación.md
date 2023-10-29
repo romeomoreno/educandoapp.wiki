@@ -10,7 +10,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** El documento IEEE830 es una especificación detallada de los requisitos del sistema para "EducandoApp." Contiene información esencial sobre la funcionalidad, el rendimiento y la interfaz de usuario de la aplicación.
 <br/>
 
-**Acceso:**
+**Acceso:** [Documento IEEE830](https://drive.google.com/file/d/11_WdZcw1qxsw_HSwOkdTYvgrhXF9x2uE/view?usp=drive_link)
 
 
 
