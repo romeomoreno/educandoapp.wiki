@@ -54,7 +54,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** En este video, un miembro del equipo, Juan Balza, presenta la aplicación en su estado durante el Sprint 1, detallando sus características clave.
 <br/>
 
-**Acceso:** [Video Demo del Sprint 1]()
+**Acceso:** [[Video Demo del Sprint 1](https://www.youtube.com/watch?v=pKX7SC3NoBU)]
 
 ## **Video Demo (Sprint 2)** 🎥
 
