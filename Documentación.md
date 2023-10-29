@@ -43,7 +43,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** Los casos de uso describen cómo los actores interactúan con "EducandoApp". Ofrecen una visión detallada de las interacciones y escenarios dentro de la aplicación.
 <br/>
 
-**Acceso:**
+**Acceso:** [Casos de Uso](https://github.com/romeomoreno/educandoapp/blob/develop/documentacion/caso%20de%20uso.jpg)
 
 <br/>
 
