@@ -1,15 +1,15 @@
 En esta sección, compartimos los detalles relacionados con las pruebas y el control de calidad de nuestro proyecto "EducandoApp" y las automatizadas realizadas con Selenium:
 
-## **SPRINT 1**
+## 📋 **SPRINT 1**
 
-### **Casos de prueba** 🎥
+### **Casos de prueba** 📊
 
 Documentamos 4 casos de prueba fundamentales para garantizar la calidad y el rendimiento de EducandoApp. Puedes acceder a los detalles completos y los resultados en el siguiente enlace: 
 
 También adjuntamos capturas de pantalla de los mismos:
 
 
-## **SPRINT 2**
+## 📋 **SPRINT 2**
 
 ### **Video de Accesibilidad** 🎥
 
