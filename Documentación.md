@@ -61,6 +61,6 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** En este video, el equipo completo muestra la versión final de "EducandoApp" con todas las características desarrolladas en el Sprint 2.
 <br/>
 
-Acceso: [Video Demo del Sprint 2]()
+Acceso: [Video Demo del Sprint 2](https://www.youtube.com/watch?v=Ke2M_sSPmJ0)
 
 
