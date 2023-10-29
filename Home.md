@@ -28,7 +28,9 @@ Acompaña a nuestro equipo de desarrollo en su emocionante viaje, desde la conce
 
 [Reuniones Sprint 0](Sprint 0.md)
 
-### **3. Testing:** 
+### **3. Documentación:** 
+
+### **4. Testing:** 
 
  📃
 
