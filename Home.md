@@ -16,21 +16,27 @@ EducandoApp es la aplicación móvil complementaria de nuestra plataforma web, E
 
 Descubre todo lo relacionado con nuestro proyecto EducandoApp:
 
-### **Maquetado del Proyecto:**
+### **1. Maquetado del Proyecto:**
 
 Explora cómo diseñamos nuestra plataforma para brindarte la mejor experiencia.
 
-### **Reuniones del Equipo:** 
+[Wiki Maquetado](maquetado.md)
+
+### **2. Reuniones del Equipo:** 
 
 Acompaña a nuestro equipo de desarrollo en su emocionante viaje, desde la concepción de ideas hasta el exitoso lanzamiento de la plataforma.
+
+[Reuniones Sprint 0](Sprint 0.md)
+
+### **3. Testing:** 
 
  📃
 
 ## **Nuestro Equipo** 💡
-- AGUIRRE, Cintia Valeria Bettiana
-- APARACIO, Fernando
-- BALZA, Juan
-- DIAZ, Dario
-- LUNA, Juan Eduardo
-- MORENO, Romeo
-- RAMOS, Isaias
+-	<a href="https://github.com/aguirre-valeria">AGUIRRE, Cintia Valeria Bettiana</a>
+- <a href="https://github.com/Aparicio-Fernando">APARICIO, Fernando</a> 
+-	<a href="https://github.com/JuanBalza">BALZA, Juan</a>
+-	<a href="https://github.com/dario1595">DIAZ, Dario</a>
+-	<a href="https://github.com/eduscba">LUNA, Juan Eduardo</a>
+-	<a href="https://github.com/isaias4912">RAMOS Isaias Ruben </a>
+-	<a href="https://github.com/romeomoreno">MORENO, Romeo</a>
