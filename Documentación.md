@@ -27,7 +27,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** El modelo relacional detalla cómo se organizan y relacionan las tablas en la base de datos de "EducandoApp." Proporciona una visión más profunda de la estructura de datos subyacente.
 <br/>
 
-**Acceso:**
+**Acceso:** [Modelo relacional](https://github.com/romeomoreno/educandoapp/blob/develop/documentacion/Modelo%20relacional.jpeg)
 
 
 ## **4. Diagrama de clases** 📊
