@@ -16,3 +16,4 @@
 - El development team se reúne para ultimar detalles de la aplicación.
 - Se termina de corregir los posibles errores que se presentaron.
 - Se actualiza el documento IEE830.
+- [Videos](https://github.com/romeomoreno/educandoapp/wiki/Documentaci%C3%B3n#-videos)
