@@ -35,7 +35,7 @@ En esta página se anexa la documentación relacionada con nuestro proyecto "Edu
 **Descripción:** Este diagrama representa las clases y las relaciones entre ellas en el sistema "EducandoApp". Proporciona una visión general de la estructura del código.
 <br/>
 
-**Acceso:**
+**Acceso:** [Diagrama de clases](https://github.com/romeomoreno/educandoapp/blob/develop/documentacion/Diagrama%20de%20clases.jpeg)
 
 
 ## **5. Casos de Uso** 📖
