@@ -22,7 +22,7 @@
 - El development team se reúne para ultimar detalles definitivos de la aplicación.
 - Se termina de corregir los posibles errores que se presentaron y arreglamos base de datos .sql
 
-### **Daily 23/09/2023** 📝
+### **Daily 29/10/2023** 📝
 
 - El development team se reúne para entregar los diagramas restantes y lograr el cierre del Sprint 2.
 - Se hace constancia en el foro de la entrega del Sprint 2 del grupo.
