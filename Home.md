@@ -1,10 +1,13 @@
 # 🚀 **¡Bienvenidos a la Wiki de EducandoApp!** 📚 📱
 
-Indicaciones para probar la App:
-✅ Usuario registrado con cursos agregados
+✅Indicaciones para probar la App:
+
+ Usuario registrado con cursos agregados
 
    Usuario: romeo@gmail.com
+
    contraseña: romeo123
+
 
 EducandoApp es la aplicación móvil complementaria de nuestra plataforma web, Educando. ¿Qué puedes hacer con EducandoApp? En nuestra aplicación móvil, puedes:
 
